@@ -1,4 +1,4 @@
-This is a bunch of ideas for potential enemies before I actually implement them. I'll update the page as I get more ideas.
+This is a bunch of ideas for potential enemies before I actually implement them. I'll update the page as I think of more.
 
 
 **Red Apple**
